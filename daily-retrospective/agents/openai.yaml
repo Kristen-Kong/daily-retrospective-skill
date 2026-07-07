@@ -1,0 +1,4 @@
+interface:
+  display_name: "Daily Retrospective"
+  short_description: "Generate end-of-day work retrospectives"
+  default_prompt: "Use $daily-retrospective to create a concise daily review from today's Codex work and a few high-value external references."
